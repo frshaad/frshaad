@@ -1,5 +1,41 @@
-### Hi there👋, My name is Farshad Hatami.
-#### In the middle of the 1990s, I was born. At [the university](https://en.wikipedia.org/wiki/Babol_Noshirvani_University_of_Technology), I majored in Architecture Engineering, but fate and my interest eventually led me to programming. I began learning on my own and with the aid of online tools, and I'm meant to keep learning forever.
+# Hi, I'm Farshad Hatami
 
-## I use the following technologies and tools:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
+I'm a **Front-End Developer** specializing in **React, Next.js, and TypeScript**.
+
+I studied Architectural Engineering at [Babol Noshirvani University of Technology](https://en.wikipedia.org/wiki/Babol_Noshirvani_University_of_Technology) before transitioning into software development through self-directed learning and hands-on projects.
+
+I enjoy building web applications with a focus on **type safety, maintainable architecture, performance, and developer experience**.
+
+## Tech Stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
+
+**Backend & Data**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)
+
+**Libraries & Tools**
+
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge\&logo=reactquery\&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)
+
+## What I Build
+
+I mainly work on **full-stack web applications with a strong frontend focus**, using Next.js for both the UI and application layer.
+
+My projects commonly involve:
+
+* Type-safe application architecture
+* Authentication and authorization
+* Database design and ORM
+* API design and data validation
+* Caching and performance optimization
+* SEO and web performance
+
+Most of my repositories are practical projects where I explore these concepts and improve my software engineering skills.
