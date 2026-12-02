@@ -63,9 +63,3 @@ I build web applications with React and Next.js, focusing on practical solutions
 </td>
 </tr>
 </table>
-
----
-
-### Background
-
-B.Sc. in Architectural Engineering · [Babol Noshirvani University of Technology](https://en.wikipedia.org/wiki/Babol_Noshirvani_University_of_Technology)
