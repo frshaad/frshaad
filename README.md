@@ -49,18 +49,16 @@ I build web applications with React and Next.js, focusing on practical solutions
 <tr>
 <td width="50%" valign="top">
 <h3>Vigil</h3>
+<img src="./assets/vigil.webp" alt="Vigil dashboard screenshot" width="100%">
 <p>Website & API Monitoring Platform</p>
-<p>
-<sub>Next.js · TypeScript · Prisma · Better Auth · Zod</sub>
-</p>
+<p><sub>Next.js · TypeScript · Prisma · Better Auth · Zod</sub></p>
 <a href="https://vigil-eta-nine.vercel.app/">Live Demo</a> · <a href="https://github.com/frshaad/vigil">Source Code</a>
 </td>
 <td width="50%" valign="top">
 <h3>Lingo</h3>
+<img src="./assets/lingo.webp" alt="Lingo vocabulary learning app screenshot" width="100%">
 <p>Vocabulary Learning Platform</p>
-<p>
-<sub>Next.js · TypeScript · Drizzle ORM · Zustand</sub>
-</p>
+<p><sub>Next.js · TypeScript · Drizzle ORM · Zustand</sub></p>
 <a href="https://lingo-kohl-gamma.vercel.app/">Live Demo</a> · <a href="https://github.com/frshaad/lingo">Source Code</a>
 </td>
 </tr>
@@ -71,4 +69,3 @@ I build web applications with React and Next.js, focusing on practical solutions
 ### Background
 
 B.Sc. in Architectural Engineering · [Babol Noshirvani University of Technology](https://en.wikipedia.org/wiki/Babol_Noshirvani_University_of_Technology)
-
