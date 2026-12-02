@@ -4,7 +4,7 @@
 
 I build web applications with React and Next.js, focusing on practical solutions, well-structured code, and reliable user interfaces.
 
-[GitHub](https://github.com/frshaad) · [Email](mailto:farshad.hatami95@gmail.com)
+[Email](mailto:farshad.hatami95@gmail.com)
 
 ---
 
