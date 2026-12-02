@@ -2,55 +2,58 @@
 
 I'm a **Front-End Developer** focused on building modern web applications with **React, Next.js, and TypeScript**.
 
-I transitioned into software development through self-directed learning and hands-on projects. I enjoy understanding how things work, building things from scratch, and continuously improving my engineering skills.
+I care about writing clean, type-safe, and maintainable code, building reliable user interfaces, and creating applications with a good user experience.
 
-My current focus is on **well-structured, type-safe, maintainable applications** with good performance and developer experience.
+I also have hands-on experience with server-side features, authentication, and data management in full-stack Next.js applications.
 
 ## Tech Stack
 
-**Core**
+**Languages**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**UI & State**
+**Frontend**
 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge\&logo=reactquery\&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**Backend & Data**
+**State Management & Data Fetching**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 
-## What I Work On
+**Server-Side Development & Data**
 
-I mainly build **full-stack web applications with a strong frontend focus**.
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
+![Better Auth](https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 
-I'm particularly interested in:
+**Tools**
 
-* Type-safe application architecture
-* Authentication and authorization
-* Databases and data modeling
-* APIs and server-side development
-* Caching and performance
-* Web standards, accessibility, and SEO
-* Developer experience and maintainable code
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## Selected Work
+## Areas of Interest
 
-My pinned repositories contain the projects I'm currently most proud of. They cover different aspects of modern web development and are the best place to see how I approach building software.
+- Type-safe application development
+- Frontend architecture and component design
+- Authentication and authorization
+- Server-side development with Next.js
+- Data modeling and ORM-based database access
+- API design and integration
+- Web performance and accessibility
+- Developer experience and code quality
 
-## Currently Learning
+## Selected Projects
 
-I'm expanding my backend and systems knowledge and currently learning **Go**.
+My pinned repositories showcase my work, including full-stack applications built with modern web technologies. They reflect my approach to application architecture, development, and problem-solving.
 
 ## Background
 
-I studied **Architectural Engineering** at [Babol Noshirvani University of Technology](https://en.wikipedia.org/wiki/Babol_Noshirvani_University_of_Technology) before transitioning into software development.
-
----
-
-*Always learning, building, and refining.*
+I hold a **B.Sc. in Architectural Engineering** from [Babol Noshirvani University of Technology](https://en.wikipedia.org/wiki/Babol_Noshirvani_University_of_Technology). I later transitioned into software development through self-directed learning and practical projects.
